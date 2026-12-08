@@ -55,8 +55,8 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name  "Sawood Anwar"
+          git config user.email "111611775+sawoodanwar@users.noreply.github.com"
           git add citations.json
           if git diff --cached --quiet; then
             echo "No changes to citations.json — skipping commit."
